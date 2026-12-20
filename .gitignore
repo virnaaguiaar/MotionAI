@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+SlimeVR-Server/
+
+.ipynb_checkpoints/
+.env
+
+data/*.csv
+data/*.sto
+data/*.mot
